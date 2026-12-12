@@ -1,0 +1,24 @@
+# Visual Studio build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.pdb
+*.cache
+# Local databases - commit a clean sample/schema instead of real data
+*.mdf
+*.ldf
+*.laccdb
+*.ldb
+# Archives / backups
+*.zip
+*.rar
+*.bak
+*.tmp
+Thumbs.db
+desktop.ini
